@@ -16,9 +16,9 @@
 
 ###
 
-<h3 align="left">Data Scientist and Software Engineering Student from Brazil. Feel free to explore my projects!</h3>
-<h3 align="left">🔭 I'm working on AI and Machine Learning solutions<br><br>
-                 🌱 I'm currently learning TypeScript<br><br>
+<h3 align="left">AI Engineer and Master's student in Artificial Intelligence. Feel free to explore my projects!</h3>
+<h3 align="left">🔭 I'm working on Gen AI and Machine Learning solutions<br><br>
+                 🌱 I'm currently learning NLP<br><br>
                  🚗 My hobbies are driving and working out!<br><br>
                     </h3>
 
@@ -118,8 +118,8 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=eduardo-de-bastiani&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=true&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=eduardo-de-bastiani&hide=jupyter%20notebook&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=radical&hide_border=true&order=2" height="150" alt="languages graph"  />
+  <img src="https://github-stats-extended.vercel.app/api?username=eduardo-de-bastiani&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=eduardo-de-bastiani&rank_icon=github&show_icons=true&include_all_commits=true&theme=transparent"  />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=eduardo-de-bastiani&layout=compact&langs_count=5&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=eduardo-de-bastiani&layout=compact&langs_count=5&theme=transparent"  />
 </div>
 
 ###
